@@ -1,0 +1,19 @@
+{
+  "name": "semantic-release-nexus",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {},
+  "keywords": [
+    "semantic-release",
+    "nexus",
+    "plugin",
+    "sonatype"
+  ],
+  "dependencies": {
+    "axios": "^1.8.1"
+  },
+  "peerDependencies": {
+    "semantic-release": ">=18.0.0"
+  }
+}
